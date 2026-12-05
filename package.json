@@ -1,0 +1,23 @@
+{
+  "name": "dorm-booking-ts",
+  "version": "1.0.0",
+  "description": "ระบบจองหอพัก (Dormitory Booking System) - REST API ด้วย Elysia + Bun + MySQL และหน้าเว็บ HTML/TS",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "build:client": "bun build public/ts/rooms.ts public/ts/booking.ts public/ts/auth.ts public/ts/admin.ts --outdir public/js --target browser",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.4.3",
+    "@elysiajs/static": "^1.4.12",
+    "elysia": "^1.4.32",
+    "mysql2": "^3.26.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}
