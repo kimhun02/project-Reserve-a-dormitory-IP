@@ -8,7 +8,12 @@
     "dev": "bun --watch src/index.ts",
     "start": "bun run src/index.ts",
     "build:client": "bun build public/ts/rooms.ts public/ts/booking.ts public/ts/auth.ts public/ts/admin.ts --outdir public/js --target browser",
-    "typecheck": "tsc --noEmit"
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test ./test",
+    "test:e2e": "playwright test",
+    "test:e2e:install": "playwright install chromium",
+    "check": "bun run lint && bun run typecheck && bun run test"
   },
   "dependencies": {
     "@elysiajs/cors": "^1.4.3",
@@ -17,7 +22,11 @@
     "mysql2": "^3.26.1"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
     "@types/bun": "^1.4.5",
-    "typescript": "^7.0.2"
+    "eslint": "^10.16.0",
+    "typescript": "6.0.2",
+    "typescript-eslint": "^8.74.0"
   }
 }

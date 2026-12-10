@@ -14,6 +14,6 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["src/**/*.ts", "public/ts/**/*.ts"],
-  "exclude": ["node_modules", "dist", "public/js"]
+  "include": ["src/**/*.ts", "public/ts/**/*.ts", "test/**/*.ts", "e2e/**/*.ts", "playwright.config.ts"],
+  "exclude": ["node_modules", "dist", "public/js", "test-results", "playwright-report"]
 }
